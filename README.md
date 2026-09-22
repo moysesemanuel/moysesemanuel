@@ -66,6 +66,20 @@ Pricing platform for small businesses (3D printing, confectionery, resale and ma
 
 ---
 
+### 🔹 DaBi Agendaí (SaaS)
+Multi-tenant scheduling platform for appointment-based businesses (barbershops, salons, studios and clinics).
+
+**Highlights:**
+- One subdomain per business, with isolated data and sessions  
+- Serializable transactions to prevent double booking  
+- Recurring billing, loyalty program, Web Push, Telegram and WhatsApp notifications  
+- Unit and E2E tests (Playwright) with a real Postgres in CI  
+
+🔒 Private code (commercial product). Architecture and technical decisions:  
+👉 https://github.com/moysesemanuel/dabi-agendai-showcase
+
+---
+
 ### 🔹 DaBiSync
 Identity synchronization hub for educational platforms, with a monitoring dashboard.
 
@@ -87,19 +101,6 @@ Central authentication shared by multiple systems.
 - Input validation with Zod and transactional e-mail  
 
 👉 https://github.com/moysesemanuel/login_system
-
----
-
-### 🔹 Barbershop System
-Full system with scheduling, customer area and admin panel.
-
-**Features:**
-- Online scheduling  
-- Customer dashboard  
-- Service management  
-- Backoffice  
-
-👉 https://github.com/moysesemanuel/portfolio-dabitech
 
 ---
 
@@ -190,6 +191,20 @@ Plataforma de precificação para pequenos negócios (impressão 3D, confeitaria
 
 ---
 
+### 🔹 DaBi Agendaí (SaaS)
+Plataforma de agendamento multi-tenant para negócios que atendem por horário marcado (barbearias, salões, estúdios e clínicas).
+
+**Destaques:**
+- Um subdomínio por estabelecimento, com dados e sessões isolados  
+- Transações Serializable para impedir agendamento duplicado  
+- Cobrança recorrente, fidelidade e notificações por Web Push, Telegram e WhatsApp  
+- Testes unitários e E2E (Playwright) com Postgres real no CI  
+
+🔒 Código privado (produto comercial). Arquitetura e decisões técnicas:  
+👉 https://github.com/moysesemanuel/dabi-agendai-showcase
+
+---
+
 ### 🔹 DaBiSync
 Hub de sincronização de identidades entre plataformas educacionais, com dashboard de monitoramento.
 
@@ -211,19 +226,6 @@ Autenticação central compartilhada por múltiplos sistemas.
 - Validação de dados com Zod e e-mail transacional  
 
 👉 https://github.com/moysesemanuel/login_system
-
----
-
-### 🔹 Sistema de Barbearia
-Sistema completo com agendamento, área do cliente e painel administrativo.
-
-**Funcionalidades:**
-- Agendamento online  
-- Área do cliente  
-- Gestão de serviços  
-- Backoffice  
-
-👉 https://github.com/moysesemanuel/portfolio-dabitech
 
 ---
 
