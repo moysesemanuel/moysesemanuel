@@ -1,113 +1,70 @@
-# 👋 Hi, I'm Moyses Emanuel
+## Hey, I'm Moyses
 
-💻 Full Stack Developer · TypeScript · Next.js · React · Node.js
-📍 Curitiba, Brazil
-🟢 **Open to remote roles** (full-time or contractor) · Brazil / LATAM · comfortable overlapping US time zones
+Full stack dev from Curitiba, Brazil. I mostly write TypeScript: Next.js and React on the front, Node.js and Postgres on the back.
 
-🇧🇷 [Versão em Português](#-versão-em-português)
+I spent the last two years on production systems at an ed-tech company (Node.js/TypeScript and some PHP/Laravel), and nights and weekends building my own SaaS products under **DaBi Tech**. Both are live, and you can log in and click around (links below).
 
----
+I'm currently **looking for a remote role**, full-time or contractor. Happy to overlap with US hours.
 
-## 🚀 About me
-
-I build web systems end to end, from data modeling to the interface, with a focus on clear business rules, automated tests and production stability.
-
-- 2+ years working on production systems: backend of an educational platform (Node.js + TypeScript) and PHP/Laravel systems
-- Founder of **DaBi Tech**, where I design, build and ship my own SaaS products solo
-- Spec-driven development with AI (Claude Code): I use AI daily and review and test everything it generates
-- CI on every pull request: lint, typecheck, tests and build
-
-**Core:** TypeScript · Next.js · React · Node.js (NestJS, Express) · PostgreSQL (Prisma)
-**Also:** PHP/Laravel · Tailwind CSS · Vite · Supabase · Neon · Docker · GitHub Actions · Vercel · Sentry
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,nextjs,react,nodejs,nestjs,postgres,prisma,tailwind,docker,githubactions,vercel,laravel" />
+</p>
 
 ---
 
-## 📌 Featured Projects
+### DaBi Price
+**Pricing for small businesses.** A lot of small business owners set their prices by gut feeling. DaBi Price helps them work out the real cost of a product (materials, time, fees, marketplace cuts) and what to charge for it. It started with 3D printing and now covers confectionery, resale and marketplaces.
 
-### 🔹 DaBi Price (SaaS)
-Pricing platform for small businesses (3D printing, confectionery, resale and marketplaces). Built solo, from product to production.
+<img src="./assets/dabi-price.jpg" width="700" alt="DaBi Price pricing calculator" />
 
-- Recurring billing with Mercado Pago and concurrency-safe webhooks
-- 62 unit test suites + 9 integration suites against a real Postgres
-- CI running lint, typecheck, tests and build on every PR
-- Architecture decisions documented in ADRs
+Some things I'm happy with:
+- Recurring billing with Mercado Pago, with webhooks that don't break when two arrive at the same time
+- 62 unit test suites and 9 integration suites that run against a real Postgres
+- Every PR goes through lint, typecheck, tests and build before merging
+- I write down architecture decisions as ADRs, so future me knows why things are the way they are
 
-🌐 [Live](https://price.dabitech.com.br) · 🧪 [Live demo](https://price.dabitech.com.br/login) (UI in Portuguese, shared account: try pricing and saving calculations; billing and account settings are locked)
-Demo login: `demo@dabitech.com.br` · password: `DabiDemo#2026`
+[Website](https://price.dabitech.com.br) · [Try the demo](https://price.dabitech.com.br/login) · [How it's built](https://github.com/moysesemanuel/dabi-price-showcase)
 
-🔒 Private code (commercial product) · 📖 [Architecture & technical decisions](https://github.com/moysesemanuel/dabi-price-showcase)
+### Emanor
+**Online booking for barbershops, salons and studios.** Each business gets its own subdomain, its own data and its own booking page.
 
-### 🔹 Emanor (SaaS)
-Multi-tenant scheduling platform for appointment-based businesses (barbershops, salons, studios and clinics).
+<img src="./assets/emanor-admin.jpg" width="700" alt="Emanor admin dashboard" />
 
-- One subdomain per business, with isolated data and sessions
-- Serializable transactions to prevent double booking
-- Recurring billing, loyalty program, Web Push, Telegram and WhatsApp notifications
-- Unit and E2E tests (Playwright) with a real Postgres in CI
+- Serializable transactions, so two clients can't grab the same time slot
+- Recurring billing, a loyalty program, and reminders by Web Push, Telegram and WhatsApp
+- Playwright E2E tests against a real Postgres in CI
 
-🌐 [Live](https://emanor.dabitech.com.br) · 🧪 [Live demo](https://demonstracao.dabitech.com.br/admin) (UI in Portuguese, read-only with sample data)
-Demo login: `demo@dabitech.com.br` · password: `Recrutador@2026`
+[Website](https://emanor.dabitech.com.br) · [Try the demo](https://demonstracao.dabitech.com.br/admin) · [How it's built](https://github.com/moysesemanuel/dabi-agendai-showcase)
 
-🔒 Private code (commercial product) · 📖 [Architecture & technical decisions](https://github.com/moysesemanuel/dabi-agendai-showcase)
+**Demo logins** (the UI is in Portuguese):
 
-### 🔹 DaBiSync
-Identity synchronization hub for educational platforms, with a monitoring dashboard.
+| Product | E-mail | Password | Notes |
+|---|---|---|---|
+| DaBi Price | `demo@dabitech.com.br` | `DabiDemo#2026` | Shared account. You can price products and save calculations; billing is locked |
+| Emanor | `demo@dabitech.com.br` | `Recrutador@2026` | Read-only, with sample data |
 
-- API: NestJS, Prisma, PostgreSQL, Docker, Swagger
-- Sync logs, failure handling and manual reprocessing
-- Dashboard: Next.js, React Query, Zod
+The code of both products is private since they're commercial. The showcase repos explain the architecture and the main technical decisions.
 
-📂 [API](https://github.com/moysesemanuel/dabisync-api) · [Web](https://github.com/moysesemanuel/dabisync-web)
-
-### 🔹 Other work
-- **[Login System](https://github.com/moysesemanuel/login_system):** central authentication shared by multiple systems (Node.js, Express, Prisma, Neon, Zod, transactional e-mail)
-- **Question bank platform (professional project):** Moodle-integrated question management with advanced filters, PDF/DOCX export and REST APIs documented with Swagger
+### Smaller projects
+- **[DaBiSync](https://github.com/moysesemanuel/dabisync-api)**: syncs user identities between educational platforms. NestJS + Prisma API with sync logs and manual reprocessing, and a [Next.js dashboard](https://github.com/moysesemanuel/dabisync-web) to keep an eye on it.
+- **[Login System](https://github.com/moysesemanuel/login_system)**: one login shared by several apps. Express, Prisma, Zod and transactional e-mail.
 
 ---
 
-## 📈 Currently
+### How I work
+I plan features as short specs before writing code, and I use Claude Code a lot to build them. I still review and test everything it writes, because I'm the one who gets the call when it breaks.
 
-- Launching DaBi Price and Emanor
-- Improving backend architecture and test coverage
-- Using AI in a structured way across the whole development cycle
+Most of my professional work lived in private repos, so the commit graph only shows part of it.
 
----
-
-## 📬 Contact
-
-[LinkedIn](https://www.linkedin.com/in/moysesemanuel/) · ✉️ mecs.cwb@gmail.com
-
----
+**Contact:** [LinkedIn](https://www.linkedin.com/in/moysesemanuel/) · mecs.cwb@gmail.com
 
 <details>
-<summary><h2>🇧🇷 Versão em Português</h2></summary>
+<summary>Em português</summary>
 
-### 👨‍💻 Sobre mim
+<br>
 
-Construo sistemas web de ponta a ponta, da modelagem de dados à interface, com foco em regras de negócio bem definidas, testes automatizados e estabilidade em produção.
+Sou dev full stack em Curitiba e trabalho principalmente com TypeScript: Next.js e React no front, Node.js e Postgres no back. Passei os últimos dois anos em sistemas de produção numa empresa de educação (Node.js/TypeScript e um pouco de PHP/Laravel) e, nas horas vagas, construí meus próprios SaaS na **DaBi Tech**: o [DaBi Price](https://price.dabitech.com.br), de precificação para pequenos negócios, e o [Emanor](https://emanor.dabitech.com.br), de agendamento online. Os dois estão no ar e têm demo (logins na tabela acima).
 
-- Mais de 2 anos em sistemas de produção: back-end de uma plataforma educacional (Node.js + TypeScript) e sistemas em PHP/Laravel
-- Criador da **DaBi Tech**, onde projeto, desenvolvo e publico sozinho meus próprios produtos SaaS
-- Desenvolvimento orientado a especificação com IA (Claude Code): uso IA todo dia e reviso e testo tudo o que ela gera
-- CI em toda pull request: lint, typecheck, testes e build
-
-**Principais:** TypeScript · Next.js · React · Node.js (NestJS, Express) · PostgreSQL (Prisma)
-**Também:** PHP/Laravel · Tailwind CSS · Vite · Supabase · Neon · Docker · GitHub Actions · Vercel · Sentry
-
-**Aberto a vagas remotas** (CLT, PJ ou contractor).
-
-### 📌 Projetos em destaque
-
-**DaBi Price (SaaS):** plataforma de precificação para pequenos negócios. Cobrança recorrente com Mercado Pago e webhooks seguros contra concorrência, 62 suítes de testes unitários + 9 de integração com Postgres, CI em toda PR e ADRs. [Site](https://price.dabitech.com.br) · [Demo](https://price.dabitech.com.br/login) (login `demo@dabitech.com.br`, senha `DabiDemo#2026`, conta compartilhada: dá para precificar e salvar cálculos; cobrança e configurações da conta ficam bloqueadas) · [Arquitetura e decisões técnicas](https://github.com/moysesemanuel/dabi-price-showcase)
-
-**Emanor (SaaS):** agendamento multi-tenant para negócios com horário marcado. Um subdomínio por estabelecimento, transações Serializable contra agendamento duplicado, cobrança recorrente, fidelidade, notificações por Web Push, Telegram e WhatsApp, testes unitários e E2E (Playwright) com Postgres real no CI. [Site](https://emanor.dabitech.com.br) · [Demo](https://demonstracao.dabitech.com.br/admin) (login `demo@dabitech.com.br`, senha `Recrutador@2026`, só leitura) · [Arquitetura e decisões técnicas](https://github.com/moysesemanuel/dabi-agendai-showcase)
-
-**DaBiSync:** hub de sincronização de identidades entre plataformas educacionais (NestJS, Prisma, PostgreSQL, Docker, Swagger) com dashboard em Next.js. [API](https://github.com/moysesemanuel/dabisync-api) · [Web](https://github.com/moysesemanuel/dabisync-web)
-
-**Outros:** [Login System](https://github.com/moysesemanuel/login_system) (autenticação central) e plataforma de banco de questões integrada ao Moodle (projeto profissional).
-
-### 📬 Contato
-
-[LinkedIn](https://www.linkedin.com/in/moysesemanuel/) · ✉️ mecs.cwb@gmail.com
+Estou procurando uma vaga remota (CLT, PJ ou contractor). Me chama no [LinkedIn](https://www.linkedin.com/in/moysesemanuel/) ou em mecs.cwb@gmail.com.
 
 </details>
