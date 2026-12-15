@@ -2,7 +2,7 @@
   <img src="./assets/banner.svg" width="100%" alt="Moyses Emanuel — Full-stack developer who builds SaaS products. Available for remote roles. Curitiba, Brazil (UTC−3)." />
 </a>
 
-<img src="./assets/highlights.svg" width="100%" alt="Now building Emanor · Open to remote, full-time or contractor roles with US-hours overlap" />
+<img src="./assets/highlights-v2.svg" width="100%" alt="Now building Emanor · Open to remote, full-time or contractor roles with US-hours overlap" />
 
 Full stack dev from Curitiba, Brazil. I mostly write TypeScript: Next.js and React on the front, Node.js and Postgres on the back.
 
